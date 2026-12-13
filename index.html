@@ -3,36 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="K.Q. Studio makes small, focused apps for Mac.">
+  <meta name="description" data-i18n-attr="content" content="K.Q. Studio makes small, focused apps for Mac.">
   <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0a0b" media="(prefers-color-scheme: dark)">
   <title>K.Q. Studio</title>
-  <link rel="icon" href="./assets/foliostamp.png">
+  <link rel="icon" href="./assets/kq-favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/kq-touch-icon.png">
+  <meta property="og:image" content="https://ciphersuper.xyz/assets/kq-social-card.png">
   <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/strings.js"></script>
+  <script src="./assets/i18n.js"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main" data-i18n>Skip to content</a>
   <header class="top">
     <div class="shell">
-      <a class="mark" href="./index.html">K.Q. Studio</a>
-      <nav class="links" aria-label="Site"><a href="./index.html" aria-current="page">Apps</a><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a></nav>
+      <a class="mark" href="./index.html" aria-label="K.Q. Studio"><svg class="kq" viewBox="0 0 224.5 123" aria-hidden="true"><g transform="translate(10 11.5)"><path fill="currentColor" d="M0 0H19.7V39.7L49.9 0H75.3L40.3 46L84.5 100H57.7L27.4 62.9L19.7 73V100H0Z"/><path fill="currentColor" fill-rule="evenodd" d="M131 -1.5a51.5 51.5 0 1 0 0 103a51.5 51.5 0 1 0 0 -103ZM131 18.2a31.8 31.8 0 1 1 0 63.6a31.8 31.8 0 1 1 0 -63.6Z"/><polygon fill="#f4502a" points="127.8,61.2 150.1,61.2 182.5,100 160.1,100"/><circle fill="#f4502a" cx="197" cy="92.5" r="7.5"/></g></svg></a>
+      <nav class="links" aria-label="Site" data-i18n-attr="aria-label"><a href="./index.html" aria-current="page" data-i18n>Apps</a><a href="./privacy.html" data-i18n>Privacy</a><a href="./terms.html" data-i18n>Terms</a></nav>
     </div>
   </header>
   <main class="shell" id="main" tabindex="-1">
     <section class="hero">
-      <p class="eyebrow">Independent Mac software</p>
-      <h1 class="h-xl">Small apps. One job each.</h1>
-      <p class="lede">K.Q. Studio builds focused tools for Mac that work offline and keep your files on your own computer.</p>
+      <p class="eyebrow" data-i18n>Independent Mac software</p>
+      <h1 class="h-xl" data-i18n>Small apps. One job each.</h1>
+      <p class="lede" data-i18n>K.Q. Studio builds focused tools for Mac that work offline and keep your files on your own computer.</p>
     </section>
-    <div class="gallery" role="group" aria-roledescription="carousel" aria-label="FolioStamp screenshots">
+    <div class="gallery" role="group" aria-roledescription="carousel" aria-label="FolioStamp screenshots" data-i18n-attr="aria-label data-dot-label" data-dot-label="Screenshot">
       <div class="window">
-        <img class="on" src="./assets/app-main-light.jpg" width="2200" height="1409" alt="The main window: your photos on the left, the watermark preview, and export settings" data-caption="Set up the watermark and export settings in one window.">
-        <img src="./assets/app-library.jpg" width="2200" height="1409" loading="lazy" alt="The template library with three saved templates" data-caption="Save templates and switch between them.">
-        <img src="./assets/app-grid.jpg" width="2200" height="1409" loading="lazy" alt="A grid of photos, each showing the same watermark" data-caption="Check the whole batch before you export.">
-        <img src="./assets/app-main-dark.jpg" width="2200" height="1409" loading="lazy" alt="The main window in dark mode" data-caption="Light and dark, to match your Mac.">
+        <img class="on" src="./assets/app-main-light.jpg" width="2200" height="1409" alt="The main window: your photos on the left, the watermark preview, and export settings" data-caption="Set up the watermark and export settings in one window." data-i18n-attr="alt data-caption">
+        <img src="./assets/app-library.jpg" width="2200" height="1409" loading="lazy" alt="The template library with three saved templates" data-caption="Save templates and switch between them." data-i18n-attr="alt data-caption">
+        <img src="./assets/app-grid.jpg" width="2200" height="1409" loading="lazy" alt="A grid of photos, each showing the same watermark" data-caption="Check the whole batch before you export." data-i18n-attr="alt data-caption">
+        <img src="./assets/app-main-dark.jpg" width="2200" height="1409" loading="lazy" alt="The main window in dark mode" data-caption="Light and dark, to match your Mac." data-i18n-attr="alt data-caption">
       </div>
-      <button class="arrow-btn prev" type="button" aria-label="Previous screenshot">←</button>
-      <button class="arrow-btn next" type="button" aria-label="Next screenshot">→</button>
+      <button class="arrow-btn prev" type="button" aria-label="Previous screenshot" data-i18n-attr="aria-label">←</button>
+      <button class="arrow-btn next" type="button" aria-label="Next screenshot" data-i18n-attr="aria-label">→</button>
       <div class="dots"></div>
       <p class="caption" aria-live="polite"></p>
     </div>
@@ -45,10 +49,11 @@
           imgs.forEach(function (im, k) { im.classList.toggle('on', k === i); });
           dots.querySelectorAll('button').forEach(function (d, k) { d.setAttribute('aria-current', k === i); });
           cap.textContent = imgs[i].dataset.caption;
+          dots.querySelectorAll('button').forEach(function (d, k) { d.setAttribute('aria-label', g.dataset.dotLabel + ' ' + (k + 1)); });
         }
         imgs.forEach(function (im, k) {
           var d = document.createElement('button'); d.type = 'button';
-          d.setAttribute('aria-label', 'Screenshot ' + (k + 1)); d.onclick = function () { show(k); };
+          d.onclick = function () { show(k); };
           dots.appendChild(d);
         });
         g.querySelector('.prev').onclick = function () { show(i - 1); };
@@ -57,31 +62,32 @@
           if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1);
         });
         show(0);
+        document.addEventListener('kq:lang', function () { show(i); });
       })();
     </script>
     <section class="block" aria-labelledby="apps">
-      <div class="block-head"><p class="eyebrow" id="apps">Apps</p></div>
+      <div class="block-head"><p class="eyebrow" id="apps" data-i18n>Apps</p></div>
       <div class="apps">
         <a class="app-row" href="./foliostamp/index.html">
           <img src="./assets/foliostamp.png" width="56" height="56" alt="">
-          <div><h3>FolioStamp</h3><p>Batch photo watermarking for Mac</p></div>
+          <div><h3>FolioStamp</h3><p data-i18n>Batch photo watermarking for Mac</p></div>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
       </div>
     </section>
     <section class="block closing" aria-labelledby="contact">
-      <p class="eyebrow" id="contact">Contact</p>
+      <p class="eyebrow" id="contact" data-i18n>Contact</p>
       <a class="mail" href="mailto:support@ciphersuper.xyz">support@ciphersuper.xyz</a>
-      <p class="hint">We reply within three business days.</p>
+      <p class="hint" data-i18n>We reply within three business days.</p>
     </section>
   </main>
   <footer class="foot">
     <div class="shell">
       <span>© 2026 K.Q. Studio</span>
-      <nav aria-label="Footer">
+      <nav aria-label="Footer" data-i18n-attr="aria-label">
         <a href="mailto:support@ciphersuper.xyz">support@ciphersuper.xyz</a>
-        <a href="./privacy.html">Privacy</a>
-        <a href="./terms.html">Terms</a>
+        <a href="./privacy.html" data-i18n>Privacy</a>
+        <a href="./terms.html" data-i18n>Terms</a>
       </nav>
     </div>
   </footer>
