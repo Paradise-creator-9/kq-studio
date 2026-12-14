@@ -39,6 +39,8 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-rad
 /* Type */
 .eyebrow { font-size: .82rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .h-xl { font-size: clamp(2.4rem, min(5.6vw, 8.6vh), 4.6rem); font-weight: 600; letter-spacing: -.055em; line-height: .96; text-wrap: balance; }
+/* A heading line that stays whole: the heading breaks between .ln spans before it breaks inside one. */
+.ln { display: inline-block; }
 .h-lg { font-size: clamp(2rem, 4.6vw, 3.6rem); font-weight: 600; letter-spacing: -.045em; line-height: 1.02; text-wrap: balance; }
 .lede { font-size: clamp(1.1rem, 1.7vw, 1.35rem); line-height: 1.45; color: var(--muted); max-width: 30em; text-wrap: pretty; }
 
