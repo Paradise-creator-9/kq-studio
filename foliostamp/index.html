@@ -10,16 +10,17 @@
   <link rel="icon" href="../assets/kq-favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/kq-touch-icon.png">
   <meta property="og:image" content="https://ciphersuper.xyz/assets/kq-social-card.png">
-  <link rel="stylesheet" href="../assets/site.css">
-  <script src="../assets/strings.js"></script>
-  <script src="../assets/i18n.js"></script>
+  <link rel="stylesheet" href="../assets/site.css?v=20261218">
+  <script src="../assets/strings.js?v=20261218"></script>
+  <script src="../assets/i18n.js?v=20261218"></script>
+  <script src="../assets/site.js?v=20261218" defer></script>
 </head>
 <body>
   <a class="skip" href="#main" data-i18n>Skip to content</a>
   <header class="top">
     <div class="shell">
       <a class="mark" href="../index.html" aria-label="K.Q. Studio"><svg class="kq" viewBox="0 0 224.5 123" aria-hidden="true"><g transform="translate(10 11.5)"><path fill="currentColor" d="M0 0H19.7V39.7L49.9 0H75.3L40.3 46L84.5 100H57.7L27.4 62.9L19.7 73V100H0Z"/><path fill="currentColor" fill-rule="evenodd" d="M131 -1.5a51.5 51.5 0 1 0 0 103a51.5 51.5 0 1 0 0 -103ZM131 18.2a31.8 31.8 0 1 1 0 63.6a31.8 31.8 0 1 1 0 -63.6Z"/><polygon fill="#f4502a" points="127.8,61.2 150.1,61.2 182.5,100 160.1,100"/><circle fill="#f4502a" cx="197" cy="92.5" r="7.5"/></g></svg></a>
-      <nav class="links" aria-label="Site" data-i18n-attr="aria-label"><a href="../index.html" data-i18n>Apps</a><a href="../privacy.html" data-i18n>Privacy</a><a href="../terms.html" data-i18n>Terms</a></nav>
+      <nav class="links" aria-label="Site" data-i18n-attr="aria-label"><a href="../index.html" data-i18n>Apps</a><a href="../privacy.html" data-i18n>Privacy</a><a href="../terms.html" data-i18n>Terms</a><a class="btn small nav-dl" href="./FolioStamp.dmg" download data-i18n>Download</a></nav>
     </div>
   </header>
   <main class="shell" id="main" tabindex="-1">
@@ -33,43 +34,16 @@
         <span class="hint" data-i18n>Free to try for 7 days · macOS 15 or later · Apple silicon and Intel</span>
       </div>
     </section>
-    <div class="gallery" role="group" aria-roledescription="carousel" aria-label="FolioStamp screenshots" data-i18n-attr="aria-label data-dot-label" data-dot-label="Screenshot">
+    <div class="gallery" role="group" aria-roledescription="carousel" aria-label="FolioStamp screenshots" data-i18n-attr="aria-label">
       <div class="window">
-        <img class="on" src="../assets/app-main-light.jpg" width="2200" height="1409" alt="The main window: your photos on the left, the watermark preview, and export settings" data-caption="Set up the watermark and export settings in one window." data-i18n-attr="alt data-caption">
-        <img src="../assets/app-library.jpg" width="2200" height="1409" loading="lazy" alt="The template library with three saved templates" data-caption="Save templates and switch between them." data-i18n-attr="alt data-caption">
-        <img src="../assets/app-grid.jpg" width="2200" height="1409" loading="lazy" alt="A grid of photos, each showing the same watermark" data-caption="Check the whole batch before you export." data-i18n-attr="alt data-caption">
-        <img src="../assets/app-main-dark.jpg" width="2200" height="1409" loading="lazy" alt="The main window in dark mode" data-caption="Light and dark, to match your Mac." data-i18n-attr="alt data-caption">
+        <img class="on" src="../assets/app-main-light.jpg" width="2200" height="1409" alt="The main window: your photos on the left, the watermark preview, and export settings" data-caption="Set up the watermark and export settings in one window." data-tab="Watermark" data-i18n-attr="alt data-caption data-tab">
+        <img src="../assets/app-library.jpg" width="2200" height="1409" loading="lazy" alt="The template library with three saved templates" data-caption="Save templates and switch between them." data-tab="Templates" data-i18n-attr="alt data-caption data-tab">
+        <img src="../assets/app-grid.jpg" width="2200" height="1409" loading="lazy" alt="A grid of photos, each showing the same watermark" data-caption="Check the whole batch before you export." data-tab="Batch" data-i18n-attr="alt data-caption data-tab">
+        <img src="../assets/app-main-dark.jpg" width="2200" height="1409" loading="lazy" alt="The main window in dark mode" data-caption="Light and dark, to match your Mac." data-tab="Dark mode" data-i18n-attr="alt data-caption data-tab">
       </div>
-      <button class="arrow-btn prev" type="button" aria-label="Previous screenshot" data-i18n-attr="aria-label">←</button>
-      <button class="arrow-btn next" type="button" aria-label="Next screenshot" data-i18n-attr="aria-label">→</button>
-      <div class="dots"></div>
+      <div class="tabs"></div>
       <p class="caption" aria-live="polite"></p>
     </div>
-    <script>
-      (function () {
-        var g = document.querySelector('.gallery'), imgs = g.querySelectorAll('.window img'),
-            dots = g.querySelector('.dots'), cap = g.querySelector('.caption'), i = 0;
-        function show(n) {
-          i = (n + imgs.length) % imgs.length;
-          imgs.forEach(function (im, k) { im.classList.toggle('on', k === i); });
-          dots.querySelectorAll('button').forEach(function (d, k) { d.setAttribute('aria-current', k === i); });
-          cap.textContent = imgs[i].dataset.caption;
-          dots.querySelectorAll('button').forEach(function (d, k) { d.setAttribute('aria-label', g.dataset.dotLabel + ' ' + (k + 1)); });
-        }
-        imgs.forEach(function (im, k) {
-          var d = document.createElement('button'); d.type = 'button';
-          d.onclick = function () { show(k); };
-          dots.appendChild(d);
-        });
-        g.querySelector('.prev').onclick = function () { show(i - 1); };
-        g.querySelector('.next').onclick = function () { show(i + 1); };
-        g.addEventListener('keydown', function (e) {
-          if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1);
-        });
-        show(0);
-        document.addEventListener('kq:lang', function () { show(i); });
-      })();
-    </script>
 
     <section class="block" aria-labelledby="how">
       <div class="block-head">
@@ -99,14 +73,54 @@
       </div>
     </section>
 
-    <section class="block" aria-labelledby="pricing">
+    <section class="block" aria-labelledby="features">
+      <div class="block-head">
+        <p class="eyebrow" data-i18n>Features</p>
+        <h2 class="h-lg" id="features" data-i18n>Everything a watermark needs.</h2>
+      </div>
+      <div class="grid3">
+        <div class="card"><h3 data-i18n>Text and logo together</h3><p data-i18n>Stack text with a PNG, JPEG, HEIC, TIFF, or PDF logo. Each layer can be switched on or off.</p></div>
+        <div class="card"><h3 data-i18n>Corner or tiled</h3><p data-i18n>Pin the watermark to any corner or edge, or tile it across the photo. Set size, rotation, opacity, and shadow.</p></div>
+        <div class="card"><h3 data-i18n>Camera and date in the text</h3><p data-i18n>Put the capture date, camera, or lens in a watermark. FolioStamp reads them from each photo.</p></div>
+        <div class="card"><h3 data-i18n>Formats and sizes</h3><p data-i18n>Export JPEG, PNG, or HEIC, or keep each photo’s own format. Limit the long edge; photos are never enlarged.</p></div>
+        <div class="card"><h3 data-i18n>Metadata, your choice</h3><p data-i18n>Keep all metadata, remove only the location, or strip everything.</p></div>
+        <div class="card"><h3 data-i18n>Adjust one photo</h3><p data-i18n>Move the watermark on a single photo without changing the template.</p></div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="faq">
+      <div class="block-head">
+        <p class="eyebrow" data-i18n>FAQ</p>
+        <h2 class="h-lg" id="faq" data-i18n>Before you buy.</h2>
+      </div>
+      <div class="faq">
+        <details><summary data-i18n>Do my photos leave my Mac?</summary><p data-i18n>No. Photos are processed on your Mac and never uploaded. The app contacts our licence server for the trial and your licence, and checks for updates; neither request includes photos, file names, or templates.</p></details>
+        <details><summary data-i18n>What happens when the trial ends?</summary><p data-i18n>Exporting stops until you enter a licence. Editing, templates, and preview keep working, and nothing is charged.</p></details>
+        <details><summary data-i18n>How many Macs can I use it on?</summary><p data-i18n>Up to three. To move to a new Mac, deactivate the licence in the app on the old one, then activate it on the new one.</p></details>
+        <details><summary data-i18n>Does it need an internet connection?</summary><p data-i18n>Only to start the trial or activate a licence, and from time to time to confirm the licence. Watermarking and exporting work offline.</p></details>
+        <details><summary data-i18n>Will it change my original photos?</summary><p data-i18n>No. Every export is a new file in the folder you choose. FolioStamp never overwrites a source photo.</p></details>
+        <details><summary data-i18n>Can I get a refund?</summary><p data-i18n>Yes, within 14 days of purchase. Email <a href="mailto:support@ciphersuper.xyz">support@ciphersuper.xyz</a> from the address you bought with.</p></details>
+      </div>
+    </section>
+
+    <section class="block center" aria-labelledby="pricing">
       <div class="block-head">
         <p class="eyebrow" data-i18n>Pricing</p>
         <h2 class="h-lg" id="pricing" data-i18n>Free to set up.<br>Pay when you export.</h2>
         <p class="lede" data-i18n>Editing, templates, and preview are always free. A 7-day trial unlocks unlimited exports and ends on its own, with no charge.</p>
       </div>
-      <div class="prices">
-        <div class="price-row"><h3>FolioStamp Pro</h3><p data-i18n>Unlimited exports on up to three Macs. Pay once, no subscription.</p><b>$24.99</b></div>
+      <div class="buy">
+        <h3>FolioStamp Pro</h3>
+        <p class="amount">$24.99</p>
+        <p class="once" data-i18n>One-time purchase</p>
+        <ul>
+          <li data-i18n>Unlimited exports</li>
+          <li data-i18n>Up to three Macs</li>
+          <li data-i18n>No subscription</li>
+          <li data-i18n>14-day refund</li>
+        </ul>
+        <a class="btn" href="https://www.creem.io/product/prod_x70mW4jkAYo89uS9HSoTW" data-i18n>Buy a licence · $24.99</a>
+        <a class="try" href="./FolioStamp.dmg" download data-i18n>Or try it free for 7 days →</a>
       </div>
       <p class="note" data-i18n>Price in US dollars; tax may be added at checkout. Payment is handled by Creem, our reseller. You receive a licence key by email and enter it in the app. Refunds within 14 days of purchase: see the <a href="../terms.html">terms</a>.</p>
     </section>
