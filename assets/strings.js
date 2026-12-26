@@ -113,8 +113,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "The main window: your photos on the left, the watermark preview, and export settings": {
     "zh-Hans": "主窗口：左侧的照片、水印预览和导出设置",
-    "zh-Hant": "主視窗：左側的照片、浮水印預覽和匯出設定",
-    "ja": "メインウインドウ：左に写真、ウォーターマークのプレビュー、書き出し設定",
+    "zh-Hant": "主視窗：左側的照片、浮水印預覽和輸出設定",
+    "ja": "メインウインドウ：左に写真、透かしのプレビュー、書き出し設定",
     "ko": "메인 윈도우: 왼쪽의 사진, 워터마크 미리보기, 내보내기 설정",
     "de": "Das Hauptfenster: links deine Fotos, dazu die Wasserzeichen-Vorschau und die Exporteinstellungen",
     "fr": "La fenêtre principale : vos photos à gauche, l’aperçu du filigrane et les réglages d’exportation",
@@ -123,8 +123,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Set up the watermark and export settings in one window.": {
     "zh-Hans": "在同一个窗口里设置水印和导出选项。",
-    "zh-Hant": "在同一個視窗裡設定浮水印和匯出選項。",
-    "ja": "ウォーターマークと書き出し設定を、ひとつのウインドウで。",
+    "zh-Hant": "在同一個視窗裡設定浮水印和輸出選項。",
+    "ja": "透かしと書き出し設定を、ひとつのウインドウで。",
     "ko": "워터마크와 내보내기 설정을 한 윈도우에서.",
     "de": "Wasserzeichen und Exporteinstellungen in einem Fenster einrichten.",
     "fr": "Réglez le filigrane et l’exportation dans une seule fenêtre.",
@@ -154,7 +154,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "A grid of photos, each showing the same watermark": {
     "zh-Hans": "照片网格，每张都带有相同的水印",
     "zh-Hant": "照片格狀顯示，每張都帶有相同的浮水印",
-    "ja": "同じウォーターマークが入った写真のグリッド",
+    "ja": "同じ透かしが入った写真のグリッド",
     "ko": "같은 워터마크가 들어간 사진들의 격자 보기",
     "de": "Ein Raster aus Fotos, jedes mit demselben Wasserzeichen",
     "fr": "Une grille de photos portant toutes le même filigrane",
@@ -163,7 +163,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Check the whole batch before you export.": {
     "zh-Hans": "导出前先检查整批照片。",
-    "zh-Hant": "匯出前先檢查整批照片。",
+    "zh-Hant": "輸出前先檢查整批照片。",
     "ja": "書き出す前に、すべての写真を確認。",
     "ko": "내보내기 전에 전체 사진을 확인하세요.",
     "de": "Prüfe den ganzen Stapel vor dem Export.",
@@ -214,7 +214,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Batch photo watermarking for Mac": {
     "zh-Hans": "Mac 上的照片批量加水印工具",
     "zh-Hant": "Mac 上的照片批次加浮水印工具",
-    "ja": "Macで写真にまとめてウォーターマーク",
+    "ja": "Macで写真に透かしを一括追加",
     "ko": "Mac용 사진 일괄 워터마크",
     "de": "Fotos stapelweise mit Wasserzeichen versehen, auf dem Mac",
     "fr": "Filigranez vos photos par lots sur Mac",
@@ -253,8 +253,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Watermark a whole shoot on your Mac. Templates, batch export, and local processing.": {
     "zh-Hans": "在 Mac 上给整组照片加水印。模板、批量导出、本地处理。",
-    "zh-Hant": "在 Mac 上為整組照片加浮水印。範本、批次匯出、本機處理。",
-    "ja": "撮影した写真すべてにMacでウォーターマーク。テンプレート、一括書き出し、ローカル処理。",
+    "zh-Hant": "在 Mac 上為整組照片加浮水印。範本、批次輸出、本機處理。",
+    "ja": "撮影した写真すべてに、Macで透かしを。テンプレート、一括書き出し、ローカル処理。",
     "ko": "촬영한 사진 전체에 Mac에서 워터마크를. 템플릿, 일괄 내보내기, 로컬 처리.",
     "de": "Versieh ein ganzes Shooting auf dem Mac mit Wasserzeichen. Vorlagen, Stapelexport, lokale Verarbeitung.",
     "fr": "Filigranez toute une séance photo sur votre Mac. Modèles, exportation par lots, traitement local.",
@@ -264,7 +264,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "FolioStamp · Batch photo watermarking for Mac": {
     "zh-Hans": "FolioStamp · Mac 照片批量加水印",
     "zh-Hant": "FolioStamp · Mac 照片批次加浮水印",
-    "ja": "FolioStamp · Macで写真にまとめてウォーターマーク",
+    "ja": "FolioStamp · Macで写真に透かしを一括追加",
     "ko": "FolioStamp · Mac용 사진 일괄 워터마크",
     "de": "FolioStamp · Wasserzeichen im Stapel für den Mac",
     "fr": "FolioStamp · Filigrane par lots pour Mac",
@@ -274,7 +274,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Watermark the whole shoot.": {
     "zh-Hans": "一次给整组照片加上水印。",
     "zh-Hant": "一次為整組照片加上浮水印。",
-    "ja": "撮影した全カットに、まとめてウォーターマーク。",
+    "ja": "撮影した全カットに、まとめて透かしを。",
     "ko": "촬영분 전체에 워터마크를 한 번에.",
     "de": "Wasserzeichen für das ganze Shooting.",
     "fr": "Filigranez toute la séance.",
@@ -353,8 +353,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Save your watermark, export settings, and destination folder together. Pick one and go.": {
     "zh-Hans": "把水印、导出设置和目标文件夹存在一起，选一个就能开始。",
-    "zh-Hant": "把浮水印、匯出設定和目標檔案夾存在一起，選一個就能開始。",
-    "ja": "ウォーターマーク、書き出し設定、保存先フォルダをまとめて保存。選ぶだけで始められます。",
+    "zh-Hant": "把浮水印、輸出設定和目標檔案夾存在一起，選一個就能開始。",
+    "ja": "透かし、書き出し設定、保存先フォルダをまとめて保存。選ぶだけで始められます。",
     "ko": "워터마크, 내보내기 설정, 대상 폴더를 함께 저장하세요. 하나를 고르면 바로 시작됩니다.",
     "de": "Sichere Wasserzeichen, Exporteinstellungen und Zielordner zusammen. Eine auswählen und loslegen.",
     "fr": "Enregistrez ensemble le filigrane, les réglages d’exportation et le dossier de destination. Choisissez-en un, c’est parti.",
@@ -383,8 +383,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Check every photo with its watermark before you export, portrait and landscape together.": {
     "zh-Hans": "导出前逐张查看带水印的效果，竖幅和横幅一起看。",
-    "zh-Hant": "匯出前逐張查看帶浮水印的效果，直式和橫式一起看。",
-    "ja": "書き出す前に、ウォーターマーク入りの写真を1枚ずつ確認。縦位置も横位置も一緒に。",
+    "zh-Hant": "輸出前逐張查看帶浮水印的效果，直式和橫式一起看。",
+    "ja": "書き出す前に、透かし入りの写真を1枚ずつ確認。縦位置も横位置も一緒に。",
     "ko": "내보내기 전에 워터마크가 들어간 사진을 모두 확인하세요. 세로와 가로 사진을 함께.",
     "de": "Prüfe vor dem Export jedes Foto mit Wasserzeichen, Hoch- und Querformat zusammen.",
     "fr": "Vérifiez chaque photo avec son filigrane avant d’exporter, portraits et paysages ensemble.",
@@ -394,7 +394,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "A grid of photos, each with the same watermark in the corner": {
     "zh-Hans": "照片网格，每张的角落都有相同的水印",
     "zh-Hant": "照片格狀顯示，每張的角落都有相同的浮水印",
-    "ja": "隅に同じウォーターマークが入った写真のグリッド",
+    "ja": "隅に同じ透かしが入った写真のグリッド",
     "ko": "모서리에 같은 워터마크가 들어간 사진들의 격자 보기",
     "de": "Ein Raster aus Fotos, jedes mit demselben Wasserzeichen in der Ecke",
     "fr": "Une grille de photos, chacune avec le même filigrane dans le coin",
@@ -423,7 +423,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Several sizes, one export": {
     "zh-Hans": "多种尺寸，一次导出",
-    "zh-Hant": "多種尺寸，一次匯出",
+    "zh-Hant": "多種尺寸，一次輸出",
     "ja": "複数のサイズを、一度の書き出しで",
     "ko": "여러 크기를 한 번의 내보내기로",
     "de": "Mehrere Größen, ein Export",
@@ -453,7 +453,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Everything is processed on your Mac. Exports are copies, so your originals stay untouched.": {
     "zh-Hans": "所有处理都在你的 Mac 上完成。导出的是副本，原片不会被改动。",
-    "zh-Hant": "所有處理都在你的 Mac 上完成。匯出的是副本，原始檔不會被更動。",
+    "zh-Hant": "所有處理都在你的 Mac 上完成。輸出的是副本，原始檔不會被更動。",
     "ja": "処理はすべてMac上で行われます。書き出されるのはコピーなので、オリジナルはそのまま残ります。",
     "ko": "모든 처리는 Mac에서 이루어집니다. 내보내는 것은 복사본이므로 원본은 그대로 남습니다.",
     "de": "Alles wird auf deinem Mac verarbeitet. Exportiert werden Kopien, deine Originale bleiben unverändert.",
@@ -473,7 +473,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Free to set up.<br>Pay when you export.": {
     "zh-Hans": "设置免费，<br>导出时再付费。",
-    "zh-Hant": "設定免費，<br>匯出時再付費。",
+    "zh-Hant": "設定免費，<br>輸出時再付費。",
     "ja": "設定は無料。<br>支払いは書き出すときに。",
     "ko": "설정은 무료.<br>내보낼 때 결제하세요.",
     "de": "Einrichten ist kostenlos.<br>Bezahlt wird beim Export.",
@@ -483,7 +483,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Editing, templates, and preview are always free. A 7-day trial unlocks unlimited exports and ends on its own, with no charge.": {
     "zh-Hans": "编辑、模板和预览始终免费。7 天试用期内可不限量导出，到期自动结束，不会扣费。",
-    "zh-Hant": "編輯、範本和預覽始終免費。7 天試用期內可不限量匯出，到期自動結束，不會扣款。",
+    "zh-Hant": "編輯、範本和預覽始終免費。7 天試用期內可不限量輸出，到期自動結束，不會扣款。",
     "ja": "編集、テンプレート、プレビューはいつでも無料。7日間の無料体験では枚数制限なしで書き出せ、自動で終了します。料金はかかりません。",
     "ko": "편집, 템플릿, 미리보기는 언제나 무료입니다. 7일 체험 기간에는 제한 없이 내보낼 수 있으며, 자동으로 종료되고 요금이 청구되지 않습니다.",
     "de": "Bearbeiten, Vorlagen und Vorschau sind immer kostenlos. Eine 7-tägige Testphase schaltet unbegrenzte Exporte frei und endet von selbst, ohne Kosten.",
@@ -493,7 +493,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Unlimited exports on up to three Macs. Pay once, no subscription.": {
     "zh-Hans": "最多可在三台 Mac 上不限量导出。一次付费，无需订阅。",
-    "zh-Hant": "最多可在三台 Mac 上不限量匯出。一次付費，無需訂閱。",
+    "zh-Hant": "最多可在三台 Mac 上不限量輸出。一次付費，無需訂閱。",
     "ja": "最大3台のMacで枚数制限なく書き出せます。支払いは一度だけ、サブスクリプションなし。",
     "ko": "최대 3대의 Mac에서 제한 없이 내보내기. 한 번만 결제하며 구독이 없습니다.",
     "de": "Unbegrenzte Exporte auf bis zu drei Macs. Einmal zahlen, kein Abo.",
@@ -534,7 +534,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Watermark": {
     "zh-Hans": "水印",
     "zh-Hant": "浮水印",
-    "ja": "ウォーターマーク",
+    "ja": "透かし",
     "ko": "워터마크",
     "de": "Wasserzeichen",
     "fr": "Filigrane",
@@ -584,7 +584,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Everything a watermark needs.": {
     "zh-Hans": "加水印需要的，都在这里。",
     "zh-Hant": "加浮水印需要的，都在這裡。",
-    "ja": "ウォーターマークに必要なものを、すべて。",
+    "ja": "透かしに必要なものを、すべて。",
     "ko": "워터마크에 필요한 모든 것.",
     "de": "Alles, was ein Wasserzeichen braucht.",
     "fr": "Tout ce qu’il faut pour un filigrane.",
@@ -624,7 +624,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Pin the watermark to any corner or edge, or tile it across the photo. Set size, rotation, opacity, and shadow.": {
     "zh-Hans": "把水印固定在任意角落或边缘，或平铺满整张照片。大小、旋转、不透明度和阴影都可以调。",
     "zh-Hant": "把浮水印固定在任意角落或邊緣，或並排鋪滿整張照片。大小、旋轉、不透明度和陰影都可以調整。",
-    "ja": "ウォーターマークを好きな隅や辺に固定するか、写真全体に敷き詰めます。サイズ、回転、不透明度、シャドウを調整できます。",
+    "ja": "透かしを好きな隅や辺に固定するか、写真全体に敷き詰めます。サイズ、回転、不透明度、シャドウを調整できます。",
     "ko": "워터마크를 원하는 모서리나 가장자리에 고정하거나 사진 전체에 바둑판식으로 배열하세요. 크기, 회전, 불투명도, 그림자를 조절할 수 있습니다.",
     "de": "Setze das Wasserzeichen in eine Ecke oder an einen Rand oder kachle es über das ganze Foto. Größe, Drehung, Deckkraft und Schatten sind einstellbar.",
     "fr": "Placez le filigrane dans un coin ou sur un bord, ou répétez-le sur toute la photo. Réglez la taille, la rotation, l’opacité et l’ombre.",
@@ -644,7 +644,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Put the capture date, camera, or lens in a watermark. FolioStamp reads them from each photo.": {
     "zh-Hans": "在水印里加入拍摄日期、相机或镜头，FolioStamp 会从每张照片里读取。",
     "zh-Hant": "在浮水印裡加入拍攝日期、相機或鏡頭，FolioStamp 會從每張照片裡讀取。",
-    "ja": "撮影日、カメラ、レンズをウォーターマークに入れられます。FolioStampが写真ごとに読み取ります。",
+    "ja": "撮影日、カメラ、レンズを透かしに入れられます。FolioStampが写真ごとに読み取ります。",
     "ko": "촬영 날짜, 카메라, 렌즈를 워터마크에 넣을 수 있습니다. FolioStamp가 사진마다 읽어 옵니다.",
     "de": "Setze Aufnahmedatum, Kamera oder Objektiv ins Wasserzeichen. FolioStamp liest sie aus jedem Foto.",
     "fr": "Ajoutez la date de prise de vue, l’appareil ou l’objectif au filigrane. FolioStamp les lit dans chaque photo.",
@@ -663,7 +663,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Export JPEG, PNG, or HEIC, or keep each photo’s own format. Limit the long edge; photos are never enlarged.": {
     "zh-Hans": "导出 JPEG、PNG 或 HEIC，也可以保持每张照片原来的格式。可以限制长边，照片不会被放大。",
-    "zh-Hant": "匯出 JPEG、PNG 或 HEIC，也可以保持每張照片原來的格式。可以限制長邊，照片不會被放大。",
+    "zh-Hant": "輸出 JPEG、PNG 或 HEIC，也可以保持每張照片原來的格式。可以限制長邊，照片不會被放大。",
     "ja": "JPEG、PNG、HEICで書き出すか、写真ごとの元のフォーマットを保ちます。長辺を制限でき、写真が拡大されることはありません。",
     "ko": "JPEG, PNG, HEIC로 내보내거나 사진마다 원래 포맷을 유지하세요. 긴 변을 제한할 수 있으며 사진이 확대되는 일은 없습니다.",
     "de": "Exportiere als JPEG, PNG oder HEIC oder behalte das Format jedes Fotos bei. Begrenze die lange Kante; Fotos werden nie vergrößert.",
@@ -704,7 +704,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Move the watermark on a single photo without changing the template.": {
     "zh-Hans": "只移动某一张照片上的水印，不影响模板。",
     "zh-Hant": "只移動某一張照片上的浮水印，不影響範本。",
-    "ja": "テンプレートを変えずに、1枚の写真だけウォーターマークを動かせます。",
+    "ja": "テンプレートを変えずに、1枚の写真だけ透かしを動かせます。",
     "ko": "템플릿은 그대로 두고 사진 한 장의 워터마크만 옮길 수 있습니다.",
     "de": "Verschiebe das Wasserzeichen auf einem einzelnen Foto, ohne die Vorlage zu ändern.",
     "fr": "Déplacez le filigrane sur une seule photo sans modifier le modèle.",
@@ -763,7 +763,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Exporting stops until you enter a licence. Editing, templates, and preview keep working, and nothing is charged.": {
     "zh-Hans": "输入许可证之前无法导出。编辑、模板和预览照常可用，也不会扣费。",
-    "zh-Hant": "輸入授權之前無法匯出。編輯、範本和預覽照常可用，也不會扣款。",
+    "zh-Hant": "輸入授權之前無法輸出。編輯、範本和預覽照常可用，也不會扣款。",
     "ja": "ライセンスを入力するまで書き出しができなくなります。編集、テンプレート、プレビューは引き続き使え、料金はかかりません。",
     "ko": "라이선스를 입력할 때까지 내보내기가 중단됩니다. 편집, 템플릿, 미리보기는 계속 사용할 수 있으며 요금은 청구되지 않습니다.",
     "de": "Der Export pausiert, bis du eine Lizenz eingibst. Bearbeiten, Vorlagen und Vorschau funktionieren weiter, und es wird nichts berechnet.",
@@ -803,8 +803,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Only to start the trial or activate a licence, and from time to time to confirm the licence. Watermarking and exporting work offline.": {
     "zh-Hans": "只有开始试用、激活许可证以及偶尔确认许可证时需要。加水印和导出都可以离线进行。",
-    "zh-Hant": "只有開始試用、啟用授權以及偶爾確認授權時需要。加浮水印和匯出都可以離線進行。",
-    "ja": "無料体験の開始時、ライセンスの有効化時、そしてときどきライセンスを確認するときだけ必要です。ウォーターマークの追加と書き出しはオフラインで使えます。",
+    "zh-Hant": "只有開始試用、啟用授權以及偶爾確認授權時需要。加浮水印和輸出都可以離線進行。",
+    "ja": "無料体験の開始時、ライセンスの有効化時、そしてときどきライセンスを確認するときだけ必要です。透かしの追加と書き出しはオフラインで使えます。",
     "ko": "체험을 시작하거나 라이선스를 활성화할 때, 그리고 가끔 라이선스를 확인할 때만 필요합니다. 워터마크 적용과 내보내기는 오프라인에서도 됩니다.",
     "de": "Nur zum Start der Testphase, zum Aktivieren einer Lizenz und gelegentlich zur Bestätigung der Lizenz. Wasserzeichen und Export funktionieren offline.",
     "fr": "Seulement pour démarrer l’essai ou activer une licence, et de temps en temps pour confirmer la licence. Le filigrane et l’exportation fonctionnent hors ligne.",
@@ -823,7 +823,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "No. Every export is a new file in the folder you choose. FolioStamp never overwrites a source photo.": {
     "zh-Hans": "不会。每次导出都是新文件，保存在你选择的文件夹里。FolioStamp 绝不会覆盖原始照片。",
-    "zh-Hant": "不會。每次匯出都是新檔案，儲存在你選擇的檔案夾裡。FolioStamp 絕不會覆蓋原始照片。",
+    "zh-Hant": "不會。每次輸出都是新檔案，儲存在你選擇的檔案夾裡。FolioStamp 絕不會覆蓋原始照片。",
     "ja": "いいえ。書き出しは毎回、選んだフォルダに新しいファイルとして保存されます。FolioStampが元の写真を上書きすることはありません。",
     "ko": "아니요. 내보낼 때마다 선택한 폴더에 새 파일이 만들어집니다. FolioStamp는 원본 사진을 절대 덮어쓰지 않습니다.",
     "de": "Nein. Jeder Export ist eine neue Datei im Ordner deiner Wahl. FolioStamp überschreibt nie ein Originalfoto.",
@@ -863,7 +863,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "Unlimited exports": {
     "zh-Hans": "不限量导出",
-    "zh-Hant": "不限量匯出",
+    "zh-Hant": "不限量輸出",
     "ja": "書き出し枚数は無制限",
     "ko": "무제한 내보내기",
     "de": "Unbegrenzte Exporte",

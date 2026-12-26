@@ -3,6 +3,9 @@
 // visitor's own choice (kept in localStorage as "kq-lang"), the first browser language the site
 // has, English. An element marked data-i18n has its content translated; data-i18n-attr="alt title"
 // names attributes to translate. A text with no translation stays English.
+// An image marked data-i18n-src shows the app in the site's language: its src names the English
+// picture (assets/app-grid.jpg), and every other language has the same file names in assets/<language>/.
+// Those images are loading="lazy", so that the browser does not fetch the English one first.
 (function () {
   var LANGS = [
     ["en", "English", "EN"], ["zh-Hans", "简体中文", "简"], ["zh-Hant", "繁體中文", "繁"], ["ja", "日本語", "日"],
@@ -40,6 +43,16 @@
     return lang !== "en" && entry && entry[lang] ? entry[lang] : source;
   }
 
+  function picture(img, lang) {
+    var english = img.getAttribute("data-en-src") || img.getAttribute("src");
+    var src = lang === "en" ? english : english.replace("assets/", "assets/" + lang + "/");
+    img.setAttribute("data-en-src", english);
+    if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+  }
+  function pictures(lang) {
+    document.querySelectorAll("img[data-i18n-src]").forEach(function (img) { picture(img, lang); });
+  }
+
   function collect() {
     document.querySelectorAll("[data-i18n], [data-i18n-attr]").forEach(function (el) {
       var item = { el: el, html: el.hasAttribute("data-i18n") ? el.innerHTML : null, attrs: {} };
@@ -51,6 +64,7 @@
   }
   function apply(lang) {
     root.lang = lang;
+    pictures(lang);
     originals.forEach(function (item) {
       if (item.html !== null) item.el.innerHTML = translated(item.html, lang);
       Object.keys(item.attrs).forEach(function (name) { item.el.setAttribute(name, translated(item.attrs[name], lang)); });
@@ -90,6 +104,12 @@
   root.lang = lang;
   // Hide the English text for the moment before the translation is in place.
   if (lang !== "en") root.classList.add("i18n-wait");
+  // Give each picture its language as soon as it is in the page, before anything is loaded for it.
+  if (lang !== "en" && document.readyState === "loading" && window.MutationObserver) {
+    var early = new MutationObserver(function () { pictures(lang); });
+    early.observe(root, { childList: true, subtree: true });
+    document.addEventListener("DOMContentLoaded", function () { early.disconnect(); });
+  }
   function start() {
     try {
       collect();

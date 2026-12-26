@@ -73,8 +73,8 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "<strong>Photos and watermarks.</strong> FolioStamp processes photos and watermarks on your Mac. We do not receive the photos, watermark assets, filenames, export folders, or templates you use in the app.": {
     "zh-Hans": "<strong>照片和水印。</strong>FolioStamp 在你的 Mac 上处理照片和水印。我们不会收到你在应用中使用的照片、水印素材、文件名、导出文件夹或模板。",
-    "zh-Hant": "<strong>照片和浮水印。</strong>FolioStamp 在你的 Mac 上處理照片和浮水印。我們不會收到你在 App 中使用的照片、浮水印素材、檔案名稱、匯出檔案夾或範本。",
-    "ja": "<strong>写真とウォーターマーク。</strong>FolioStampは、写真とウォーターマークをMac上で処理します。アプリで使う写真、ウォーターマークの素材、ファイル名、書き出し先フォルダ、テンプレートを私たちが受け取ることはありません。",
+    "zh-Hant": "<strong>照片和浮水印。</strong>FolioStamp 在你的 Mac 上處理照片和浮水印。我們不會收到你在 App 中使用的照片、浮水印素材、檔案名稱、輸出檔案夾或範本。",
+    "ja": "<strong>写真と透かし。</strong>FolioStampは、写真と透かしをMac上で処理します。アプリで使う写真、透かしの素材、ファイル名、書き出し先フォルダ、テンプレートを私たちが受け取ることはありません。",
     "ko": "<strong>사진과 워터마크.</strong> FolioStamp는 사진과 워터마크를 사용자의 Mac에서 처리합니다. 앱에서 사용하는 사진, 워터마크 소재, 파일 이름, 내보내기 폴더, 템플릿은 저희에게 전달되지 않습니다.",
     "de": "<strong>Fotos und Wasserzeichen.</strong> FolioStamp verarbeitet Fotos und Wasserzeichen auf deinem Mac. Wir erhalten weder die Fotos noch die Wasserzeichen-Dateien, Dateinamen, Exportordner oder Vorlagen, die du in der App verwendest.",
     "fr": "<strong>Photos et filigranes.</strong> FolioStamp traite les photos et les filigranes sur votre Mac. Nous ne recevons ni les photos, ni les fichiers de filigrane, ni les noms de fichiers, ni les dossiers d’exportation, ni les modèles que vous utilisez dans l’app.",
@@ -83,7 +83,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "<strong>Templates and settings.</strong> Templates and preferences are stored on your Mac. If you choose to remember an export destination, FolioStamp saves permission to access that folder again. You can delete a saved template or forget a saved destination in the app.": {
     "zh-Hans": "<strong>模板和设置。</strong>模板和偏好设置保存在你的 Mac 上。如果你选择记住导出位置，FolioStamp 会保存再次访问该文件夹的权限。你可以在应用中删除已保存的模板，或让它忘记已保存的导出位置。",
-    "zh-Hant": "<strong>範本和設定。</strong>範本和偏好設定儲存在你的 Mac 上。如果你選擇記住匯出位置，FolioStamp 會儲存再次取用該檔案夾的權限。你可以在 App 中刪除已儲存的範本，或讓它忘記已儲存的匯出位置。",
+    "zh-Hant": "<strong>範本和設定。</strong>範本和偏好設定儲存在你的 Mac 上。如果你選擇記住輸出位置，FolioStamp 會儲存再次取用該檔案夾的權限。你可以在 App 中刪除已儲存的範本，或讓它忘記已儲存的輸出位置。",
     "ja": "<strong>テンプレートと設定。</strong>テンプレートと環境設定はMacに保存されます。書き出し先を記憶するように選んだ場合、FolioStampはそのフォルダに再びアクセスするための権限を保存します。保存したテンプレートの削除や、記憶した書き出し先の消去は、アプリ内で行えます。",
     "ko": "<strong>템플릿과 설정.</strong> 템플릿과 환경설정은 사용자의 Mac에 저장됩니다. 내보내기 위치를 기억하도록 선택하면 FolioStamp가 해당 폴더에 다시 접근할 수 있는 권한을 저장합니다. 저장된 템플릿을 삭제하거나 저장된 위치를 지우는 것은 앱에서 할 수 있습니다.",
     "de": "<strong>Vorlagen und Einstellungen.</strong> Vorlagen und Einstellungen werden auf deinem Mac gespeichert. Wenn du ein Exportziel merken lässt, speichert FolioStamp die Berechtigung, wieder auf diesen Ordner zuzugreifen. Du kannst eine gesicherte Vorlage in der App löschen oder ein gemerktes Ziel vergessen lassen.",
@@ -273,7 +273,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   },
   "FolioStamp includes a 7-day free trial of unlimited exports, once per Mac. It ends on its own and nothing is charged.": {
     "zh-Hans": "FolioStamp 提供 7 天免费试用，期间可不限量导出，每台 Mac 一次。试用会自动结束，不会收取任何费用。",
-    "zh-Hant": "FolioStamp 提供 7 天免費試用，期間可不限量匯出，每台 Mac 一次。試用會自動結束，不會收取任何費用。",
+    "zh-Hant": "FolioStamp 提供 7 天免費試用，期間可不限量輸出，每台 Mac 一次。試用會自動結束，不會收取任何費用。",
     "ja": "FolioStampには、枚数制限なく書き出せる7日間の無料体験があります（Mac 1台につき1回）。自動で終了し、料金はかかりません。",
     "ko": "FolioStamp에는 제한 없이 내보낼 수 있는 7일 무료 체험이 포함되어 있으며, Mac 한 대당 한 번 제공됩니다. 자동으로 종료되며 요금이 청구되지 않습니다.",
     "de": "FolioStamp enthält eine kostenlose 7-tägige Testphase mit unbegrenzten Exporten, einmal pro Mac. Sie endet von selbst, und es wird nichts berechnet.",
@@ -314,7 +314,7 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
   "Your photos, watermarks, and templates remain yours. Our apps process them on your device.": {
     "zh-Hans": "你的照片、水印和模板始终归你所有。我们的应用在你的设备上处理它们。",
     "zh-Hant": "你的照片、浮水印和範本始終歸你所有。我們的 App 在你的裝置上處理它們。",
-    "ja": "写真、ウォーターマーク、テンプレートはあなたのものです。私たちのアプリは、それらをあなたのデバイス上で処理します。",
+    "ja": "写真、透かし、テンプレートはあなたのものです。私たちのアプリは、それらをあなたのデバイス上で処理します。",
     "ko": "사진, 워터마크, 템플릿은 계속 사용자의 것입니다. 저희 앱은 이를 사용자의 기기에서 처리합니다.",
     "de": "Deine Fotos, Wasserzeichen und Vorlagen bleiben deine. Unsere Apps verarbeiten sie auf deinem Gerät.",
     "fr": "Vos photos, filigranes et modèles restent les vôtres. Nos apps les traitent sur votre appareil.",
