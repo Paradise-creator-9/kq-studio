@@ -92,6 +92,10 @@ html.js .tabs button[aria-current="true"] { background: none; box-shadow: none; 
 /* Sections */
 .block { padding-top: clamp(88px, 12vw, 176px); }
 .block-head { display: grid; gap: 18px; margin-bottom: clamp(32px, 4.5vw, 56px); max-width: 46rem; }
+/* The home page has little below the gallery, so its sections sit closer together. */
+.home .block { padding-top: clamp(56px, 6vw, 84px); }
+.home .block-head { margin-bottom: 20px; }
+.home + .foot { margin-top: clamp(56px, 6vw, 84px); }
 
 /* Bento */
 .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
