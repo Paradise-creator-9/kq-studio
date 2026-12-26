@@ -234,21 +234,23 @@ html.i18n-wait body { visibility: hidden; }
 @keyframes arrive { from { opacity: 0; transform: translateY(26px) scale(.975); filter: blur(6px); } }
 @keyframes glow { from { opacity: 0; } }
 @media (prefers-reduced-motion: no-preference) {
-  .hero > * { animation: rise .8s var(--ease) both; }
+  /* backwards, not both: WebKit keeps the first keyframe (opacity 0) after the end when both is used here. */
+  .hero > * { animation: rise .8s var(--ease) backwards; }
   .hero > :nth-child(2) { animation-delay: .06s; }
   .hero > :nth-child(3) { animation-delay: .12s; }
   .hero > :nth-child(4) { animation-delay: .18s; }
-  .gallery .window { animation: arrive 1s var(--ease) .2s both; }
-  .gallery::before { animation: glow 1.6s ease .5s both; }
-  .gallery .tabs, .gallery .caption { animation: rise .8s var(--ease) .5s both; }
-  .gallery .caption.swap, .faq details[open] p { animation: rise .45s var(--ease) both; }
+  .gallery .window { animation: arrive 1s var(--ease) .2s backwards; }
+  .gallery::before { animation: glow 1.6s ease .5s backwards; }
+  .gallery .tabs, .gallery .caption { animation: rise .8s var(--ease) .5s backwards; }
+  .gallery .caption.swap, .faq details[open] p { animation: rise .45s var(--ease) backwards; }
 
   /* The picture leaving softens and the one arriving settles into focus. */
   .window img { transform: scale(1.012); filter: blur(5px); transition: opacity .45s ease, transform .6s var(--ease), filter .45s ease, visibility 0s .6s; }
   .window img.on { transform: none; filter: none; transition: opacity .45s ease, transform .6s var(--ease), filter .45s ease; }
 
-  html.motion .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease var(--rv-delay, 0ms), transform .8s var(--ease) var(--rv-delay, 0ms); }
-  html.motion .rv.in { opacity: 1; transform: none; }
+  /* Only the position moves: text that waits at opacity 0 leaves the page blank for anyone who scrolls quickly. */
+  html.motion .rv { transform: translateY(18px); transition: transform .8s var(--ease) var(--rv-delay, 0ms); }
+  html.motion .rv.in { transform: none; }
 
   /* An answer opens to its own height where the browser can animate that; elsewhere it just opens. */
   @supports (interpolate-size: allow-keywords) {
