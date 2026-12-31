@@ -971,4 +971,14 @@ window.KQ_STRINGS = Object.assign(window.KQ_STRINGS || {}, {
     "es": "Precio en dólares estadounidenses; pueden añadirse impuestos al pagar. Reembolsos durante los 14 días posteriores a la compra: consulta los <a href=\"../terms.html\">términos</a>.",
     "it": "Prezzo in dollari statunitensi; al pagamento possono aggiungersi le imposte. Rimborsi entro 14 giorni dall’acquisto: vedi i <a href=\"../terms.html\">termini</a>.",
   },
+  "See FolioStamp": {
+    "zh-Hans": "了解 FolioStamp",
+    "zh-Hant": "了解 FolioStamp",
+    "ja": "FolioStampを見る",
+    "ko": "FolioStamp 보기",
+    "de": "FolioStamp ansehen",
+    "fr": "Découvrir FolioStamp",
+    "es": "Ver FolioStamp",
+    "it": "Scopri FolioStamp",
+  },
 });
